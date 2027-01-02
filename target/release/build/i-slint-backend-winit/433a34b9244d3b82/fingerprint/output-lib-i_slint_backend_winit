@@ -1,1 +1,0 @@
-{"$message_type":"unused_extern","lint_level":"force-warn","unused_extern_names":["imgref","lyon_path","pin_weak","rgb","scoped_tls_hkt","scopeguard"]}
