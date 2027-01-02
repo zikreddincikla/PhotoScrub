@@ -4,3 +4,10 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+img-parts = "0.4.2"
+kamadak-exif = "0.6.2"
+rayon = "1.12.0"
+slint = "1.19.1"
+
+[build-dependencies]
+slint-build = "1.19.1"
