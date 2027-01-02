@@ -37,4 +37,4 @@ warning: unused dependency `slint`
    |
 help: consider removing the dependency on `slint`
 warning: `metaclean` (manifest) generated 4 warnings
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.43s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.68s
